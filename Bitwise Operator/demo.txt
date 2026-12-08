@@ -1,0 +1,13 @@
+Bitwise Operators:
+
+AND
+OR
+NOT
+XOR
+Left Shift
+Right Shift
+
+
+
+
+for xors values if both values are then it will be 0
